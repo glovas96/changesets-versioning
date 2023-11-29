@@ -1,0 +1,14 @@
+{
+  "name": "changesets-versioning",
+  "private": true,
+  "packageManager": "pnpm@7.33.7",
+  "scripts": {
+    "build": "pnpm --filter @lab/badge run build",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release:pack": "pnpm --filter @lab/badge run build && pnpm --filter @lab/badge pack"
+  },
+  "devDependencies": {
+    "@changesets/cli": "2.26.2"
+  }
+}
