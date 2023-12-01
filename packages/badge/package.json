@@ -1,0 +1,14 @@
+{
+  "name": "@lab/badge",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "files": [
+    "index.js",
+    "dist"
+  ]
+}
